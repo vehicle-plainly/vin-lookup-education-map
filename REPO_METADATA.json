@@ -1,0 +1,12 @@
+{
+  "name": "vin-lookup-education-map",
+  "description": "VIN lookup, VIN check, decoder, and mismatch education with clear limits from Vehicle Plainly.",
+  "aboutUrl": "https://www.vehicleplainly.com",
+  "topics": [
+    "vin-lookup",
+    "vin-decoder",
+    "vin-check",
+    "vehicle-research",
+    "vehicleplainly"
+  ]
+}

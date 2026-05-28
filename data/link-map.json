@@ -1,0 +1,59 @@
+{
+  "website": [
+    {
+      "url": "https://www.vehicleplainly.com/what-is-a-vin",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/what-is-a-vin"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vin-lookup",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-lookup"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vin-check",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-check"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/free-vin-check",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/free-vin-check"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vin-decoder",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-decoder"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vin-number-lookup",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-number-lookup"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/check-vin-before-buying",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/check-vin-before-buying"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vin-mismatch",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-mismatch"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/vehicle-plainly/vehicle-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/vehicle-plainly/vehicle-history-report-limits-map",
+      "anchor": "vehicle-history-report-limits-map"
+    },
+    {
+      "url": "https://github.com/vehicle-plainly/recall-lookup-resource-map",
+      "anchor": "recall-lookup-resource-map"
+    }
+  ],
+  "official": []
+}
